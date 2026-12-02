@@ -6,19 +6,23 @@
   "description": "Refreshed Snap Magic Media Group website.",
   "scripts": {
     "dev": "vite",
+    "check:content": "node scripts/check-content.mjs",
+    "test": "node --test scripts/content.test.mjs",
+    "typecheck": "tsc -p tsconfig.site.json",
+    "prebuild": "npm run check:content",
     "build": "vite build",
-    "postbuild": "cp dist/index.html dist/404.html",
+    "postbuild": "node scripts/finish-build.mjs",
     "deploy": "bash scripts/deploy-gh-pages.sh"
   },
   "dependencies": {
+    "@radix-ui/react-slot": "^1.1.0",
+    "@radix-ui/react-toggle": "^1.1.0",
+    "@radix-ui/react-toggle-group": "^1.1.0",
+    "class-variance-authority": "^0.7.0",
     "lucide-react": "^0.453.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.8.1",
-    "@radix-ui/react-slot": "^1.1.0",
-    "class-variance-authority": "^0.7.0",
-    "@radix-ui/react-toggle-group": "^1.1.0",
-    "@radix-ui/react-toggle": "^1.1.0"
+    "react-router-dom": "^6.8.1"
   },
   "devDependencies": {
     "@types/react": "18.2.0",
@@ -27,7 +31,9 @@
     "esbuild": "0.25.5",
     "globals": "15.12.0",
     "tailwindcss": "3.4.16",
-    "vite": "6.3.5"
+    "typescript": "^5.9.3",
+    "vite": "6.3.5",
+    "yaml": "^2.9.1"
   },
   "alias": {
     "@/*": "./src/components/ui/$1"

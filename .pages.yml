@@ -1,0 +1,631 @@
+# Saves on main publish automatically after content checks and a successful build.
+media:
+  input: static/snapmagic
+  output: /snapmagic
+  extensions: [jpg, jpeg, png, webp]
+  rename: random
+
+components:
+  heading:
+    type: object
+    fields:
+      - { name: eyebrow, label: Small heading, type: string, required: true }
+      - { name: title, label: Heading, type: string, required: true }
+      - { name: copy, label: Introduction, type: text, required: true }
+  photo:
+    type: object
+    fields:
+      - { name: src, label: Photo, type: image, required: true }
+      - name: alt
+        label: Image description
+        type: string
+        required: true
+        description: Describe the actual photo for people using screen readers.
+
+content:
+  - name: settings
+    label: Business details, logos and links
+    type: file
+    path: src/content/settings.json
+    operations: false
+    fields:
+      - {
+          name: businessName,
+          label: Business name,
+          type: string,
+          required: true,
+        }
+      - { name: ownerName, label: Contact name, type: string, required: true }
+      - { name: ownerRole, label: Contact title, type: string, required: true }
+      - {
+          name: location,
+          label: Location and ZIP code,
+          type: string,
+          required: true,
+        }
+      - { name: email, label: Contact email, type: string, required: true }
+      - { name: phone, label: Phone number, type: string, required: true }
+      - name: orderUrl
+        label: Online order / booking link
+        type: string
+        required: true
+        pattern:
+          regex: ^https://[^\s]+$
+          message: Enter the complete https:// address of your booking portal.
+      - name: logo
+        label: Header logo (light background)
+        type: image
+        required: true
+        description: The supplied horizontal logo is displayed in a wide header area.
+      - name: footerLogo
+        label: Footer logo (dark background)
+        type: image
+        required: true
+      - {
+          name: siteTitle,
+          label: Browser and search title,
+          type: string,
+          required: true,
+        }
+      - {
+          name: metaDescription,
+          label: Search description,
+          type: text,
+          required: true,
+        }
+      - {
+          name: footerDescription,
+          label: Footer introduction,
+          type: text,
+          required: true,
+        }
+      - {
+          name: copyright,
+          label: Copyright wording,
+          type: string,
+          required: true,
+        }
+      - name: navigation
+        label: Menu labels
+        type: object
+        fields:
+          - { name: home, label: Home, type: string, required: true }
+          - {
+              name: residential,
+              label: Residential,
+              type: string,
+              required: true,
+            }
+          - { name: packages, label: Packages, type: string, required: true }
+          - {
+              name: commercial,
+              label: Commercial,
+              type: string,
+              required: true,
+            }
+          - { name: contact, label: Contact, type: string, required: true }
+      - name: buttons
+        label: Button wording
+        type: object
+        fields:
+          - {
+              name: orderNow,
+              label: Header order button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: orderOnline,
+              label: Online order button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: viewPackages,
+              label: View packages button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: comparePackages,
+              label: Compare packages button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: viewWork,
+              label: View gallery link,
+              type: string,
+              required: true,
+            }
+          - {
+              name: learnMore,
+              label: Service details link,
+              type: string,
+              required: true,
+            }
+          - {
+              name: startOrder,
+              label: Package order button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: requestQuote,
+              label: Quote button,
+              type: string,
+              required: true,
+            }
+          - { name: email, label: Email button, type: string, required: true }
+          - { name: call, label: Call button, type: string, required: true }
+          - {
+              name: openEmail,
+              label: Contact form email button,
+              type: string,
+              required: true,
+            }
+          - {
+              name: backToServices,
+              label: Back to services link,
+              type: string,
+              required: true,
+            }
+          - {
+              name: includes,
+              label: Service features heading,
+              type: string,
+              required: true,
+            }
+
+  - name: slideshow
+    label: Homepage slideshow photos
+    type: file
+    path: src/content/slideshow.json
+    operations: false
+    fields:
+      - name: images
+        label: Slideshow photos (drag to reorder)
+        component: photo
+        required: true
+        list:
+          min: 1
+          max: 20
+          collapsible:
+            collapsed: true
+            summary: "{alt}"
+
+  - name: packages
+    label: Pricing cards and starting prices
+    type: file
+    path: src/content/packages.json
+    operations: false
+    fields:
+      - {
+          name: hero,
+          label: Packages page introduction,
+          component: heading,
+          required: true,
+        }
+      - {
+          name: section,
+          label: Pricing section heading,
+          component: heading,
+          required: true,
+        }
+      - name: items
+        label: Pricing cards (drag to reorder)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name} - {price}"
+        required: true
+        fields:
+          - { name: name, label: Package name, type: string, required: true }
+          - {
+              name: price,
+              label: Price including currency or quote wording,
+              type: string,
+              required: true,
+            }
+          - {
+              name: copy,
+              label: Description shown with pricing,
+              type: text,
+              required: true,
+            }
+          - { name: image, label: Card photo, type: image, required: true }
+          - {
+              name: imageAlt,
+              label: Card photo description,
+              type: string,
+              required: true,
+            }
+          - name: features
+            label: Included features (optional)
+            type: string
+            list: true
+            required: true
+          - {
+              name: published,
+              label: Show this package on the website,
+              type: boolean,
+              default: true,
+              required: true,
+            }
+      - {
+          name: pricingTitle,
+          label: Starting prices heading,
+          type: string,
+          required: true,
+        }
+      - name: pricingNotes
+        label: Starting prices and pricing notes
+        type: string
+        list: true
+        required: true
+        description: These appear on the packages and booking pages. Keep them consistent with the order portal.
+
+  - name: services
+    label: Services and individual service pages
+    type: file
+    path: src/content/services.json
+    operations: false
+    fields:
+      - name: items
+        label: Services (drag to reorder or add a new service)
+        type: object
+        required: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - { name: title, label: Service name, type: string, required: true }
+          - name: slug
+            label: Page address name
+            type: string
+            required: true
+            description: "Use a unique short name like floor-plans. The page will be /services/floor-plans. Keep this unchanged after sharing the link."
+            pattern:
+              regex: ^[a-z0-9]+(-[a-z0-9]+)*$
+              message: Use lowercase letters, numbers and single hyphens.
+          - {
+              name: description,
+              label: Short description for service cards,
+              type: text,
+              required: true,
+            }
+          - name: body
+            label: Full service description (one paragraph per item)
+            type: text
+            required: true
+            list: { min: 1 }
+          - {
+              name: features,
+              label: Included features,
+              type: string,
+              list: true,
+              required: true,
+            }
+          - { name: image, label: Service photo, type: image, required: true }
+          - {
+              name: imageAlt,
+              label: Service photo description,
+              type: string,
+              required: true,
+            }
+          - name: category
+            label: Show on which service page
+            type: select
+            required: true
+            options:
+              values:
+                - { value: residential, label: Residential }
+                - { value: commercial, label: Commercial }
+          - name: icon
+            label: Service icon
+            type: select
+            required: true
+            default: camera
+            options:
+              values:
+                - { value: camera, label: Camera }
+                - { value: film, label: Video }
+                - { value: plane, label: Drone }
+                - { value: scan, label: 3D tour / floor plan }
+                - { value: building, label: Commercial building }
+                - { value: megaphone, label: Marketing }
+          - {
+              name: published,
+              label: Show this service and its page,
+              type: boolean,
+              default: true,
+              required: true,
+            }
+
+  - name: galleries
+    label: Residential and commercial galleries
+    type: group
+    items:
+      - name: residential-photos
+        label: Residential gallery photos
+        type: file
+        path: src/content/residential-gallery.json
+        operations: false
+        fields:
+          - name: images
+            label: Photos (drag to reorder)
+            component: photo
+            required: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{alt}"
+      - name: commercial-photos
+        label: Commercial gallery photos
+        type: file
+        path: src/content/commercial-gallery.json
+        operations: false
+        fields:
+          - name: images
+            label: Photos (drag to reorder)
+            component: photo
+            required: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{alt}"
+
+  - name: pages
+    label: Page wording and images
+    type: group
+    items:
+      - name: home
+        label: Home page
+        type: file
+        path: src/content/home.json
+        operations: false
+        fields:
+          - name: hero
+            label: Opening slideshow wording and settings
+            type: object
+            required: true
+            fields:
+              - {
+                  name: eyebrow,
+                  label: Small heading,
+                  type: string,
+                  required: true,
+                }
+              - {
+                  name: title,
+                  label: Main heading,
+                  type: string,
+                  required: true,
+                }
+              - { name: copy, label: Introduction, type: text, required: true }
+              - {
+                  name: caption,
+                  label: Slideshow caption,
+                  type: text,
+                  required: true,
+                }
+              - {
+                  name: autoRotate,
+                  label: Automatically change slides,
+                  type: boolean,
+                  required: true,
+                }
+              - name: intervalSeconds
+                label: Seconds between slides
+                type: number
+                required: true
+                options: { min: 3, max: 30, step: 1 }
+          - name: portfolio
+            label: Residential and commercial gallery links
+            type: object
+            required: true
+            fields:
+              - {
+                  name: eyebrow,
+                  label: Small heading,
+                  type: string,
+                  required: true,
+                }
+              - { name: title, label: Heading, type: string, required: true }
+              - { name: copy, label: Introduction, type: text, required: true }
+              - {
+                  name: residentialTitle,
+                  label: Residential heading,
+                  type: string,
+                  required: true,
+                }
+              - {
+                  name: residentialCopy,
+                  label: Residential introduction,
+                  type: text,
+                  required: true,
+                }
+              - {
+                  name: residentialImage,
+                  label: Residential cover photo,
+                  type: image,
+                  required: true,
+                }
+              - {
+                  name: residentialAlt,
+                  label: Residential cover description,
+                  type: string,
+                  required: true,
+                }
+              - {
+                  name: commercialTitle,
+                  label: Commercial heading,
+                  type: string,
+                  required: true,
+                }
+              - {
+                  name: commercialCopy,
+                  label: Commercial introduction,
+                  type: text,
+                  required: true,
+                }
+              - {
+                  name: commercialImage,
+                  label: Commercial cover photo,
+                  type: image,
+                  required: true,
+                }
+              - {
+                  name: commercialAlt,
+                  label: Commercial cover description,
+                  type: string,
+                  required: true,
+                }
+          - {
+              name: services,
+              label: Service links section,
+              component: heading,
+              required: true,
+            }
+          - name: benefits
+            label: Closing introduction and benefits
+            type: object
+            required: true
+            fields:
+              - {
+                  name: eyebrow,
+                  label: Small heading,
+                  type: string,
+                  required: true,
+                }
+              - { name: title, label: Heading, type: string, required: true }
+              - { name: copy, label: Introduction, type: text, required: true }
+              - {
+                  name: items,
+                  label: Benefits,
+                  type: string,
+                  list: true,
+                  required: true,
+                }
+      - name: residential
+        label: Residential page
+        type: file
+        path: src/content/residential.json
+        operations: false
+        fields:
+          - {
+              name: hero,
+              label: Opening introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: intro,
+              label: Services introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: highlights,
+              label: Service highlights,
+              type: string,
+              list: true,
+              required: true,
+            }
+          - {
+              name: gallery,
+              label: Gallery heading,
+              component: heading,
+              required: true,
+            }
+      - name: commercial
+        label: Commercial page
+        type: file
+        path: src/content/commercial.json
+        operations: false
+        fields:
+          - {
+              name: hero,
+              label: Opening introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: intro,
+              label: Services introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: highlights,
+              label: Service highlights,
+              type: string,
+              list: true,
+              required: true,
+            }
+          - {
+              name: gallery,
+              label: Gallery heading,
+              component: heading,
+              required: true,
+            }
+      - name: contact
+        label: Contact and booking pages
+        type: file
+        path: src/content/contact.json
+        operations: false
+        fields:
+          - {
+              name: hero,
+              label: Contact page introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: inquiryTitle,
+              label: Inquiry heading,
+              type: string,
+              required: true,
+            }
+          - {
+              name: inquiryCopy,
+              label: Inquiry introduction,
+              type: text,
+              required: true,
+            }
+          - {
+              name: emailSubject,
+              label: Email subject for quote requests,
+              type: string,
+              required: true,
+            }
+          - {
+              name: bookingHero,
+              label: Booking page introduction,
+              component: heading,
+              required: true,
+            }
+          - {
+              name: bookingImage,
+              label: Booking page photo,
+              type: image,
+              required: true,
+            }
+          - {
+              name: bookingImageAlt,
+              label: Booking photo description,
+              type: string,
+              required: true,
+            }
+
+actions:
+  - name: publish
+    label: Publish latest saved content
+    workflow: publish.yml
+    ref: main
+
+settings:
+  content:
+    merge: true

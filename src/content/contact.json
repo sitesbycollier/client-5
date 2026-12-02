@@ -1,0 +1,17 @@
+{
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Let's talk through the shoot, quote, or campaign.",
+    "copy": "Reach Linda directly for real estate photography, video, aerials, 3D tours, floor plans, marketing services, and commercial quotes."
+  },
+  "inquiryTitle": "Ask a question or request a quote",
+  "inquiryCopy": "Tell Linda about the property, the services you need, and your preferred timing. You can email your project details or use the online order portal to book a shoot.",
+  "emailSubject": "Snap Magic Media Quote Request",
+  "bookingHero": {
+    "eyebrow": "Book a shoot",
+    "title": "Order now, or start with a custom request.",
+    "copy": "Use the online order portal for photography, video, aerial, Matterport, or floor plan appointments. For a custom quote, contact Linda with your project details."
+  },
+  "bookingImage": "/snapmagic/detail-interior.jpg",
+  "bookingImageAlt": "Professional property photography by Snap Magic Media Group"
+}

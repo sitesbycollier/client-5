@@ -1,0 +1,37 @@
+{
+  "businessName": "Snap Magic Media Group",
+  "ownerName": "Linda Beber",
+  "ownerRole": "Photographer / Owner",
+  "location": "Hot Springs, AR 71901",
+  "email": "SnapMagicMedia@gmail.com",
+  "phone": "409-383-4143",
+  "orderUrl": "https://snapmagicmedia.hd.pics/order",
+  "logo": "/snapmagic/logo-light.jpg",
+  "footerLogo": "/snapmagic/logo-dark.jpg",
+  "siteTitle": "Snap Magic Media Group | Arkansas Real Estate Media",
+  "metaDescription": "Residential and commercial real estate photography, video, aerial imaging, Matterport 3D tours, CubiCasa floor plans, and property marketing for Hot Springs and Little Rock, Arkansas.",
+  "footerDescription": "Full-service real estate, architectural, aerial, 3D tour, and marketing media for Hot Springs, Little Rock, and surrounding Arkansas markets.",
+  "copyright": "All rights reserved.",
+  "navigation": {
+    "home": "Home",
+    "residential": "Residential",
+    "packages": "Packages",
+    "commercial": "Commercial",
+    "contact": "Contact"
+  },
+  "buttons": {
+    "orderNow": "Order Now",
+    "orderOnline": "Order Online",
+    "viewPackages": "View Packages",
+    "comparePackages": "Compare Packages",
+    "viewWork": "View work",
+    "learnMore": "Learn more",
+    "startOrder": "Start an Order",
+    "requestQuote": "Request a Quote",
+    "email": "Email Linda",
+    "call": "Call Linda",
+    "openEmail": "Open Email",
+    "backToServices": "All services",
+    "includes": "What this includes"
+  }
+}

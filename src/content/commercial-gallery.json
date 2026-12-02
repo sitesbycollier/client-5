@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "src": "/snapmagic/commercial/commercial-01.jpg",
+      "alt": "Commercial property photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/commercial/commercial-02.jpg",
+      "alt": "Commercial property marketing image"
+    },
+    {
+      "src": "/snapmagic/commercial/commercial-03.jpg",
+      "alt": "Commercial photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/commercial/commercial-04.jpg",
+      "alt": "Commercial site media for business marketing"
+    },
+    {
+      "src": "/snapmagic/commercial/commercial-05.jpg",
+      "alt": "Commercial architectural media"
+    },
+    {
+      "src": "/snapmagic/commercial/commercial-06.jpg",
+      "alt": "Business property photography and site documentation"
+    }
+  ]
+}

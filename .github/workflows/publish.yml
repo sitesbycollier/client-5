@@ -1,0 +1,57 @@
+name: Publish Snap Magic website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Optional Pages CMS context
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: snapmagic-website
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      - name: Read website address
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Build website
+        run: npm run build -- --base="$SITE_BASE/"
+        env:
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish checked website
+        id: deployment
+        uses: actions/deploy-pages@v4

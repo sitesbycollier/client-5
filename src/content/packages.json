@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "eyebrow": "Packages",
+    "title": "Listing packages, with custom quotes when the scope is bigger.",
+    "copy": "Choose a residential listing package, or contact Linda for commercial, marketing, and specialty production quotes."
+  },
+  "section": {
+    "eyebrow": "Packages",
+    "title": "Find the right media package for your listing.",
+    "copy": "Compare listing media options and start your order online."
+  },
+  "items": [
+    {
+      "name": "LIST",
+      "price": "$249",
+      "copy": "Get your new listing seen on MLS, internet portals, Realtor.com, Zillow, IDX, and a property website.",
+      "image": "/snapmagic/residential/residential-01.jpg",
+      "imageAlt": "Residential property photography",
+      "features": [],
+      "published": true
+    },
+    {
+      "name": "SHOW",
+      "price": "$450",
+      "copy": "A stronger media package for agents who want more listing exposure and more value from one shoot.",
+      "image": "/snapmagic/residential/residential-03.jpg",
+      "imageAlt": "Residential listing photography",
+      "features": [],
+      "published": true
+    },
+    {
+      "name": "SELL",
+      "price": "$535",
+      "copy": "Expanded listing media plus lifestyle AI video for MLS, internet portals, IDX, and property websites.",
+      "image": "/snapmagic/residential/residential-04.jpg",
+      "imageAlt": "Property marketing photography",
+      "features": [],
+      "published": true
+    },
+    {
+      "name": "WIN",
+      "price": "$850",
+      "copy": "Customized media for larger homes, stronger listing presentation, and elevated web-ready marketing.",
+      "image": "/snapmagic/residential/residential-08.jpg",
+      "imageAlt": "Home photography",
+      "features": [],
+      "published": true
+    },
+    {
+      "name": "STAR",
+      "price": "$1,000",
+      "copy": "Luxury listing media with customized video and a premium property marketing presence.",
+      "image": "/snapmagic/residential/residential-11.jpg",
+      "imageAlt": "Luxury listing photography",
+      "features": [],
+      "published": true
+    }
+  ],
+  "pricingTitle": "Current starting points",
+  "pricingNotes": [
+    "Photography starts at $175 for homes up to 2,000 sq. ft.",
+    "Video starts at $300 for a 90-second property video.",
+    "AI video with 20 images and voice over starts at $60.",
+    "Aerial still images start at $140 when ordered with photography.",
+    "Matterport 3D tours start at $225 for spaces up to 2,000 sq. ft.",
+    "Some locations may include a small travel charge."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "eyebrow": "Commercial",
+    "title": "Architectural and business media quoted around the project.",
+    "copy": "Commercial photography, panoramic aerials, branded video, Matterport, and marketing assets are quoted based on property type, access, usage, and campaign scope."
+  },
+  "intro": {
+    "eyebrow": "Commercial media",
+    "title": "What this includes",
+    "copy": "Plan professional imagery and marketing assets around your property, audience, and business goals."
+  },
+  "highlights": [
+    "Architectural photography for commercial properties",
+    "Panoramic aerials and site documentation",
+    "Business and product video explainers",
+    "Commercial Matterport and as-built scanning",
+    "Print, web, and social media campaign assets",
+    "Custom production planning for business goals"
+  ],
+  "gallery": {
+    "eyebrow": "Commercial gallery",
+    "title": "Commercial imagery that shows the full picture.",
+    "copy": "Explore business property photography, architectural media, and aerial images."
+  }
+}

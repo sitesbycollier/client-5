@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "eyebrow": "Arkansas real estate media",
+    "title": "Snap Magic Media Group",
+    "copy": "Full-service photography, video, aerial imaging, Matterport 3D tours, CubiCasa floor plans, and listing marketing for Realtors, short-term rental owners, FSBO sellers, and commercial clients.",
+    "caption": "Visual storytelling for real estate, rentals, commercial spaces, and property marketing.",
+    "autoRotate": true,
+    "intervalSeconds": 5
+  },
+  "portfolio": {
+    "eyebrow": "Residential and commercial",
+    "title": "Property media for homes and businesses.",
+    "copy": "Explore residential listing photography, video, aerials, 3D tours, and floor plans, or plan a commercial production around your property and campaign.",
+    "residentialTitle": "Residential Media",
+    "residentialCopy": "Showcase photography with premium editing, video, aerial imaging, Matterport 3D tours, CubiCasa floor plans, property websites, and listing marketing.",
+    "residentialImage": "/snapmagic/residential/residential-02.jpg",
+    "residentialAlt": "Residential property photography by Snap Magic Media Group",
+    "commercialTitle": "Commercial Media",
+    "commercialCopy": "Architectural photography, panoramic aerials, site documentation, business video, and marketing assets quoted around the property and campaign.",
+    "commercialImage": "/snapmagic/commercial/commercial-01.jpg",
+    "commercialAlt": "Commercial property photography by Snap Magic Media Group"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Complete property media, organized around the listing.",
+    "copy": "One team for professional imagery, spatial media, video, floor plans, and launch-ready marketing assets."
+  },
+  "benefits": {
+    "eyebrow": "Media magic, made useful",
+    "title": "Built for agents who need listings to move quickly.",
+    "copy": "Snap Magic Media Group combines advanced technology with practical production experience so every property can stand out with accuracy, creativity, and a clear marketing plan.",
+    "items": [
+      "Free property website included with most services",
+      "Branded and unbranded video packages",
+      "MLS, IDX, Realtor.com, Zillow, and social-ready assets",
+      "Pay at closing option for qualifying listing media orders"
+    ]
+  }
+}

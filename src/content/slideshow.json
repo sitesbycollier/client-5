@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "src": "/snapmagic/residential/residential-01.jpg",
+      "alt": "Residential photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/residential/residential-02.jpg",
+      "alt": "Residential property photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/residential/residential-03.jpg",
+      "alt": "Listing photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/residential/residential-04.jpg",
+      "alt": "Home photography by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/residential/residential-05.jpg",
+      "alt": "Property marketing image by Snap Magic Media Group"
+    },
+    {
+      "src": "/snapmagic/residential/residential-08.jpg",
+      "alt": "Residential listing image by Snap Magic Media Group"
+    }
+  ]
+}

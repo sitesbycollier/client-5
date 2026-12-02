@@ -1,0 +1,128 @@
+{
+  "items": [
+    {
+      "title": "Real Estate Photography",
+      "slug": "photography",
+      "description": "Magazine-grade listing photography for Realtors, short-term rental owners, FSBO sellers, and luxury properties.",
+      "body": [
+        "Professional interior and exterior photography for residential listings, short-term rentals, FSBO sellers, and luxury properties across Hot Springs, Little Rock, and nearby Arkansas communities.",
+        "Premium editing brings out each property's features. Twilight photography, virtual staging, and listing marketing assets are available to complement your shoot."
+      ],
+      "features": [
+        "Interior and exterior photography",
+        "Premium image editing",
+        "Twilight photography",
+        "Virtual staging and property marketing options"
+      ],
+      "image": "/snapmagic/residential/residential-01.jpg",
+      "imageAlt": "Residential photography by Snap Magic Media Group",
+      "category": "residential",
+      "icon": "camera",
+      "published": true
+    },
+    {
+      "title": "Video Production",
+      "slug": "video",
+      "description": "Property walkthroughs, agent promos, neighborhood features, sales presentations, and AI-assisted lifestyle videos.",
+      "body": [
+        "Give prospective buyers a sense of the space with interior and exterior property walkthroughs, location aerial video, and neighborhood features.",
+        "Production can include agent promos, sales presentations, auction-site media, product videos, and cinematic property stories. Branded and unbranded versions support different listing and marketing channels."
+      ],
+      "features": [
+        "Property walkthroughs",
+        "Location and neighborhood video",
+        "Agent promos and sales presentations",
+        "Branded and unbranded packages",
+        "AI-assisted lifestyle videos"
+      ],
+      "image": "/snapmagic/residential/residential-05.jpg",
+      "imageAlt": "Property media by Snap Magic Media Group",
+      "category": "residential",
+      "icon": "film",
+      "published": true
+    },
+    {
+      "title": "Aerial Photo and Video",
+      "slug": "aerials",
+      "description": "FAA-certified drone media for listings, land, waterfront homes, commercial sites, and construction documentation.",
+      "body": [
+        "Show the property in context with aerial photographs and cinematic fly-around video. Drone media can highlight land, waterfront access, nearby features, and the scale of a commercial site.",
+        "FAA-certified drone services are available with listing photography or as a standalone project by quote."
+      ],
+      "features": [
+        "FAA-certified drone photography",
+        "Cinematic aerial video",
+        "Land and waterfront properties",
+        "Commercial and construction site documentation"
+      ],
+      "image": "/snapmagic/commercial/commercial-02.jpg",
+      "imageAlt": "Property imagery by Snap Magic Media Group",
+      "category": "residential",
+      "icon": "plane",
+      "published": true
+    },
+    {
+      "title": "Matterport 3D Tours",
+      "slug": "matterport",
+      "description": "Immersive 3D digital twins with 360-degree views, measurements, points of interest, and optional floor plans.",
+      "body": [
+        "Let buyers, tenants, and project teams explore a property before visiting. Matterport digital twins provide an immersive view of a space with measurements and on-screen points of interest.",
+        "Schematic floor plans, CubiCasa enhanced floor plans, as-built surveys, and point-cloud documentation can be discussed as part of your project."
+      ],
+      "features": [
+        "Matterport-authorized 3D scanning",
+        "360-degree views",
+        "Measurements and points of interest",
+        "Schematic and CubiCasa enhanced floor plans",
+        "As-built documentation by quote"
+      ],
+      "image": "/snapmagic/detail-interior.jpg",
+      "imageAlt": "Interior photography by Snap Magic Media Group",
+      "category": "residential",
+      "icon": "scan",
+      "published": true
+    },
+    {
+      "title": "Commercial Media",
+      "slug": "commercial-media",
+      "description": "Architectural photography, branded video, documentation, and quote-based production for business properties.",
+      "body": [
+        "Build a commercial image library around your property and business goals. Architectural photography, panoramic aerials, site documentation, branded video, and commercial Matterport scanning are available by quote.",
+        "Project scope depends on property type, access, usage, and the campaign. Contact Linda to discuss the production and the assets you need."
+      ],
+      "features": [
+        "Architectural photography",
+        "Panoramic aerials",
+        "Site and construction documentation",
+        "Commercial Matterport scanning",
+        "Business and product video"
+      ],
+      "image": "/snapmagic/commercial/commercial-01.jpg",
+      "imageAlt": "Commercial photography by Snap Magic Media Group",
+      "category": "commercial",
+      "icon": "building",
+      "published": true
+    },
+    {
+      "title": "Marketing Assets",
+      "slug": "marketing",
+      "description": "Listing websites, agent websites, branded and unbranded video packages, social media content, and print assets.",
+      "body": [
+        "Turn property media into a coordinated marketing presence. Services include listing and agent websites, social media content, business and promotional videos, and print assets.",
+        "Discuss digital business cards with QR contact sharing, brochures, flyers, presentation folders, magazines, and business cards as part of a custom marketing project."
+      ],
+      "features": [
+        "Listing and agent websites",
+        "Social media messaging and video",
+        "Business and promotional videos",
+        "Digital business cards",
+        "Brochures, flyers, and print assets"
+      ],
+      "image": "/snapmagic/residential/residential-04.jpg",
+      "imageAlt": "Listing marketing photography by Snap Magic Media Group",
+      "category": "commercial",
+      "icon": "megaphone",
+      "published": true
+    }
+  ]
+}
