@@ -15,15 +15,15 @@
   "navigation": {
     "home": "Home",
     "residential": "Residential",
-    "packages": "Packages",
+    "packages": "Pricing",
     "commercial": "Commercial",
     "contact": "Contact"
   },
   "buttons": {
     "orderNow": "Order Now",
     "orderOnline": "Order Online",
-    "viewPackages": "View Packages",
-    "comparePackages": "Compare Packages",
+    "viewPackages": "View Pricing",
+    "comparePackages": "Compare Pricing",
     "viewWork": "View work",
     "learnMore": "Learn more",
     "startOrder": "Start an Order",

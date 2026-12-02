@@ -1,5 +1,5 @@
 import type { FormEvent, ReactNode } from "react";
-import { useEffect, useId, useState } from "react";
+import { useEffect, useState } from "react";
 import {
   BrowserRouter,
   Link,
@@ -16,7 +16,6 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
-  CircleDollarSign,
   Film,
   Mail,
   MapPin,
@@ -32,7 +31,9 @@ import {
 import settings from "./content/settings.json";
 import home from "./content/home.json";
 import slideshow from "./content/slideshow.json";
-import packages from "./content/packages.json";
+import pricingData from "./content/packages.json";
+import { PricingSection } from "./components/PricingSection";
+import type { PricingContent } from "./components/PricingSection";
 import services from "./content/services.json";
 import residential from "./content/residential.json";
 import commercial from "./content/commercial.json";
@@ -45,6 +46,7 @@ import "./site.css";
 type Heading = { eyebrow: string; title: string; copy: string };
 type Photo = { src: string; alt: string };
 type Service = (typeof services.items)[number];
+const packages: PricingContent = pricingData;
 const asset = (path: string) => mediaUrl(path, import.meta.env.BASE_URL);
 const phoneUrl = `tel:${settings.phone.replace(/[^\d+]/g, "")}`;
 const emailUrl = `mailto:${settings.email}`;
@@ -217,7 +219,10 @@ const Hero = () => {
     return () => preference.removeEventListener("change", update);
   }, []);
   const rotating =
-    (home.hero.autoRotate || manualPlay) && !paused && !reducedMotion && images.length > 1;
+    (home.hero.autoRotate || manualPlay) &&
+    !paused &&
+    !reducedMotion &&
+    images.length > 1;
   useEffect(() => {
     if (!rotating) return;
     const timer = window.setInterval(
@@ -299,7 +304,7 @@ const Hero = () => {
               onClick={() => {
                 setReducedMotion(false);
                 setPaused(rotating);
-              setManualPlay(!rotating);
+                setManualPlay(!rotating);
               }}
             >
               {rotating ? <Pause /> : <Play />}
@@ -311,70 +316,12 @@ const Hero = () => {
   );
 };
 
-const PricingCard = ({ item }: { item: (typeof packages.items)[number] }) => {
-  const [expanded, setExpanded] = useState(false);
-  const id = useId();
-  return (
-    <article className={`pricing-card ${expanded ? "is-open" : ""}`}>
-      <img
-        className="pricing-photo"
-        src={asset(item.image)}
-        alt={item.imageAlt}
-        loading="lazy"
-      />
-      <div className="pricing-cover">
-        <h3>{item.name}</h3>
-      </div>
-      <button
-        type="button"
-        className="icon-button pricing-toggle"
-        aria-label={`Pricing for ${item.name}`}
-        title={`Pricing for ${item.name}`}
-        aria-expanded={expanded}
-        aria-controls={id}
-        onClick={() => setExpanded(!expanded)}
-      >
-        {expanded ? <X /> : <CircleDollarSign />}
-      </button>
-      <div id={id} className="pricing-panel">
-        <h3>{item.name}</h3>
-        <p className="package-price">{item.price}</p>
-        <p>{item.copy}</p>
-        {item.features.length > 0 && (
-          <ul className="check-list">
-            {item.features.map((feature, index) => (
-              <li key={index}>
-                <Check aria-hidden="true" />
-                {feature}
-              </li>
-            ))}
-          </ul>
-        )}
-        <OrderLink>{settings.buttons.startOrder}</OrderLink>
-      </div>
-    </article>
-  );
-};
-
 const PackagesSection = () => (
-  <section className="section pricing-section" id="packages">
-    <div className="container">
-      <HeadingBlock {...packages.section} />
-      <div className="pricing-grid">
-        {packages.items
-          .filter((item) => item.published)
-          .map((item, index) => (
-            <PricingCard key={`${item.name}-${index}`} item={item} />
-          ))}
-      </div>
-      <div className="button-row centered">
-        <OrderLink>{settings.buttons.startOrder}</OrderLink>
-        <Link className="button button-outline" to="/contact">
-          {settings.buttons.requestQuote}
-        </Link>
-      </div>
-    </div>
-  </section>
+  <PricingSection
+    content={packages}
+    orderUrl={settings.orderUrl}
+    logoUrl={asset(settings.footerLogo)}
+  />
 );
 
 const ServiceCards = ({ items = visibleServices }: { items?: Service[] }) => (

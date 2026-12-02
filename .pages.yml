@@ -202,7 +202,7 @@ content:
     fields:
       - {
           name: hero,
-          label: Packages page introduction,
+          label: Pricing page introduction,
           component: heading,
           required: true,
         }
@@ -212,8 +212,12 @@ content:
           component: heading,
           required: true,
         }
+      - name: orderLabel
+        label: Order banner wording
+        type: string
+        required: true
       - name: items
-        label: Pricing cards (drag to reorder)
+        label: Property-size pricing cards (drag to reorder)
         type: object
         list:
           collapsible:
@@ -221,34 +225,67 @@ content:
             summary: "{name} - {price}"
         required: true
         fields:
-          - { name: name, label: Package name, type: string, required: true }
+          - name: name
+            label: Property size / square-footage range
+            type: string
+            required: true
+            description: "For example: Up to 2,000 or 2,001-2,500."
+          - name: unit
+            label: Size unit below the range
+            type: string
+            required: true
+            default: square feet
           - {
               name: price,
-              label: Price including currency or quote wording,
+              label: Photography price or custom-quote wording,
               type: string,
               required: true,
             }
-          - {
-              name: copy,
-              label: Description shown with pricing,
-              type: text,
-              required: true,
-            }
-          - { name: image, label: Card photo, type: image, required: true }
-          - {
-              name: imageAlt,
-              label: Card photo description,
-              type: string,
-              required: true,
-            }
-          - name: features
-            label: Included features (optional)
+          - name: photoCount
+            label: Included photo count (optional)
             type: string
+            description: "For example: Up to 30 photos. Leave blank for a custom quote."
+          - name: description
+            label: Extra description or quote instructions (optional)
+            type: text
+          - name: optionalServices
+            label: Optional services and prices (drag to reorder)
+            type: object
             list: true
+            default: []
+            required: true
+            fields:
+              - name: name
+                label: Optional service name
+                type: string
+                required: true
+              - name: price
+                label: Optional service price
+                type: string
+                required: true
+                description: "Include the currency sign or wording, such as $75 or By quote."
+          - name: buttonLabel
+            label: Card button wording
+            type: string
+            default: Book a shoot
+            required: true
+          - name: buttonAction
+            label: Card button destination
+            type: select
+            required: true
+            default: order
+            options:
+              values:
+                - { value: order, label: Open the online booking portal }
+                - { value: quote, label: Open the contact / quote page }
+          - name: featured
+            label: Highlight this card
+            type: boolean
+            default: false
             required: true
           - {
               name: published,
-              label: Show this package on the website,
+              label: Show this pricing tier on the website,
               type: boolean,
               default: true,
               required: true,

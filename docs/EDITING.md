@@ -4,27 +4,40 @@ Open https://app.pagescms.org/github/sitesbycollier/client-5/main and sign in wi
 
 ## Common updates
 
-| Change | Pages CMS section |
-| --- | --- |
-| Logo, email, phone, order portal, menu labels | Business details, logos and links |
-| Homepage slideshow images and order | Homepage slideshow photos |
-| Slideshow speed, automatic rotation, opening wording | Page wording and images > Home page |
-| Package prices, descriptions, photos, included features | Pricing cards and starting prices |
-| Add or edit a service and its full page | Services and individual service pages |
-| Residential or commercial gallery photos | Residential and commercial galleries |
-| Residential, commercial, contact and booking wording | Page wording and images |
+| Change                                                     | Pages CMS section                     |
+| ---------------------------------------------------------- | ------------------------------------- |
+| Logo, email, phone, order portal, menu labels              | Business details, logos and links     |
+| Homepage slideshow images and order                        | Homepage slideshow photos             |
+| Slideshow speed, automatic rotation, opening wording       | Page wording and images > Home page   |
+| Property sizes, prices, photo counts and optional services | Pricing cards and starting prices     |
+| Add or edit a service and its full page                    | Services and individual service pages |
+| Residential or commercial gallery photos                   | Residential and commercial galleries  |
+| Residential, commercial, contact and booking wording       | Page wording and images               |
 
 ## Slideshow and gallery photos
 
 Open the appropriate photo list. Choose or upload a JPG, PNG, or WebP image, then describe what it shows. Drag entries to change the order. The slideshow needs at least one photo. Removing a photo from a list removes it from that display; it does not require deleting the shared image from the media library.
 
-Photos uploaded only to Media do not automatically appear on the website. Select them in the slideshow, gallery, package, or service entry and save that content too.
+Photos uploaded only to Media do not automatically appear on the website. Select them in the slideshow, gallery, or service entry and save that content too.
 
 ## Pricing cards
 
-Open a pricing card and change its name, displayed price, description, photo, or features. Drag cards to reorder them. Switch off **Show this package on the website** to hide one without deleting it. Add another card to expand the list.
+Open **Pricing cards and starting prices**, then expand a card under **Property-size pricing cards**. No HTML editing is needed. Each card has these fields:
 
-Pricing is revealed on hover, keyboard focus, or by tapping the dollar icon. The same pricing list is used on the homepage and Packages page. Starting prices appear on the Packages and booking pages. The external order portal has its own prices: update it separately so both agree.
+- **Property size / square-footage range**: for example, `Up to 2,000`.
+- **Size unit below the range**: normally `square feet`.
+- **Photography price or custom-quote wording**: for example, `$199` or `Custom quote`.
+- **Included photo count**: for example, `Up to 30 photos`. Leave blank for a quote card.
+- **Extra description or quote instructions**: optional text below the price.
+- **Optional services and prices**: add a row for each service, with its own name and price. Drag rows to reorder them, or remove a row you no longer offer. Prices are independent for each property size.
+- **Card button wording**: for example, `Book a shoot` or `Request a quote`.
+- **Card button destination**: choose the online booking portal or contact / quote page.
+- **Highlight this card**: adds the accent border and lighter background from the example.
+- **Show this pricing tier on the website**: switch off to hide the card without deleting it.
+
+Drag cards to reorder them, or add a new card for another size range. Complete its required fields and save. The order banner wording and section introduction are editable above the cards. The booking portal address and logo are shared with **Business details, logos and links**.
+
+Prices and optional services stay visible on desktop and phones; no hover or tap is needed to reveal them. The same pricing list appears on the homepage and Pricing page. Additional pricing notes appear on the Pricing and booking pages. The external order portal has its own prices: update it separately so both agree.
 
 ## Service pages
 
